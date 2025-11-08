@@ -1,0 +1,125 @@
+{
+  "providers": [
+    {
+      "npi": "1234567890",
+      "name": "Dr. Rajesh Kumar",
+      "specialty": "Cardiology",
+      "address": "123 MG Road, Bangalore, Karnataka 560001"
+    },
+    {
+      "npi": "2345678901",
+      "name": "Dr. Priya Sharma",
+      "specialty": "Dermatology",
+      "address": "456 Park Street, Mumbai, Maharashtra 400001"
+    },
+    {
+      "npi": "3456789012",
+      "name": "Dr. Amit Patel",
+      "specialty": "Orthopedics",
+      "address": "789 Connaught Place, New Delhi, Delhi 110001"
+    },
+    {
+      "npi": "4567890123",
+      "name": "Dr. Anjali Reddy",
+      "specialty": "Pediatrics",
+      "address": "321 Brigade Road, Bangalore, Karnataka 560025"
+    },
+    {
+      "npi": "5678901234",
+      "name": "Dr. Vikram Singh",
+      "specialty": "Neurology",
+      "address": "654 Marine Drive, Mumbai, Maharashtra 400020"
+    },
+    {
+      "npi": "6789012345",
+      "name": "Dr. Sneha Iyer",
+      "specialty": "Gynecology",
+      "address": "987 MG Road, Chennai, Tamil Nadu 600034"
+    },
+    {
+      "npi": "7890123456",
+      "name": "Dr. Rohan Desai",
+      "specialty": "Oncology",
+      "address": "147 Camac Street, Kolkata, West Bengal 700016"
+    },
+    {
+      "npi": "8901234567",
+      "name": "Dr. Meera Joshi",
+      "specialty": "Psychiatry",
+      "address": "258 Hiranandani, Powai, Mumbai, Maharashtra 400076"
+    },
+    {
+      "npi": "9012345678",
+      "name": "Dr. Arjun Nair",
+      "specialty": "Urology",
+      "address": "369 Banjara Hills, Hyderabad, Telangana 500034"
+    },
+    {
+      "npi": "0123456789",
+      "name": "Dr. Kavita Menon",
+      "specialty": "Endocrinology",
+      "address": "741 Jubilee Hills, Hyderabad, Telangana 500033"
+    },
+    {
+      "npi": "1122334455",
+      "name": "Dr. Sameer Khan",
+      "specialty": "Gastroenterology",
+      "address": "852 Park Circus, Kolkata, West Bengal 700017"
+    },
+    {
+      "npi": "2233445566",
+      "name": "Dr. Neha Gupta",
+      "specialty": "Ophthalmology",
+      "address": "963 Sector 18, Noida, Uttar Pradesh 201301"
+    },
+    {
+      "npi": "3344556677",
+      "name": "Dr. Rohit Agarwal",
+      "specialty": "ENT",
+      "address": "159 Race Course Road, Coimbatore, Tamil Nadu 641018"
+    },
+    {
+      "npi": "4455667788",
+      "name": "Dr. Divya Rao",
+      "specialty": "Pulmonology",
+      "address": "357 Koregaon Park, Pune, Maharashtra 411001"
+    },
+    {
+      "npi": "5566778899",
+      "name": "Dr. Karan Malhotra",
+      "specialty": "Rheumatology",
+      "address": "468 Viman Nagar, Pune, Maharashtra 411014"
+    },
+    {
+      "npi": "6677889900",
+      "name": "Dr. Pooja Shah",
+      "specialty": "Nephrology",
+      "address": "579 Bodakdev, Ahmedabad, Gujarat 380054"
+    },
+    {
+      "npi": "7788990011",
+      "name": "Dr. Aditya Verma",
+      "specialty": "Hematology",
+      "address": "680 JP Nagar, Bangalore, Karnataka 560078"
+    },
+    {
+      "npi": "8899001122",
+      "name": "Dr. Swati Banerjee",
+      "specialty": "Immunology",
+      "address": "791 Salt Lake, Kolkata, West Bengal 700064"
+    },
+    {
+      "npi": "9900112233",
+      "name": "Dr. Varun Chawla",
+      "specialty": "Anesthesiology",
+      "address": "802 Model Town, Ludhiana, Punjab 141002"
+    },
+    {
+      "npi": "1011121314",
+      "name": "Dr. Radha Krishnan",
+      "specialty": "Radiology",
+      "address": "913 Anna Nagar, Chennai, Tamil Nadu 600040"
+    }
+  ]
+}
+
